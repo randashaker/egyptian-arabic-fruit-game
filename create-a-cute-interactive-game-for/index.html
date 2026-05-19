@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>لعبة الفاكهة بالمصري</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              milk: "#fffaf0",
+              petal: "#ffdfe8",
+              mint: "#d8f3dc",
+              skysoft: "#d7ecff",
+              lemon: "#fff2a8",
+              clay: "#b86f58",
+              cocoa: "#5a4638"
+            },
+            boxShadow: {
+              soft: "0 18px 45px rgba(90, 70, 56, 0.14)"
+            }
+          }
+        }
+      };
+    </script>
+    <style>
+      html,
+      body,
+      #root {
+        min-height: 100%;
+      }
+
+      body {
+        font-family: "Trebuchet MS", Arial, sans-serif;
+      }
+
+      .grain {
+        background-image:
+          radial-gradient(circle at 18% 18%, rgba(255, 223, 232, 0.75) 0 14%, transparent 15%),
+          radial-gradient(circle at 86% 20%, rgba(216, 243, 220, 0.8) 0 12%, transparent 13%),
+          radial-gradient(circle at 14% 82%, rgba(215, 236, 255, 0.75) 0 13%, transparent 14%),
+          radial-gradient(circle at 82% 84%, rgba(255, 242, 168, 0.75) 0 12%, transparent 13%),
+          linear-gradient(135deg, #fffaf0 0%, #f9efe4 100%);
+      }
+    </style>
+  </head>
+  <body class="grain text-cocoa">
+    <main id="root"></main>
+
+    <script crossorigin src="https://unpkg.com/react@18/umd/react.development.js"></script>
+    <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+    <script type="text/babel" data-presets="react" src="/src/App.jsx"></script>
+  </body>
+</html>
